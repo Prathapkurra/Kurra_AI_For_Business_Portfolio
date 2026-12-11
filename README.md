@@ -2,7 +2,7 @@ Applied AI Solutions for Business and Technology<br>
 # Kurra_AI_For_Business_Portfolio <br>
 I built hands-on Applied AI projects that turned real business problems into working solutions. Each one taught me to test ideas carefully, check the results, and explain them clearly to the people who rely on them.<br>
 
-Reflection section<br>
+# Reflection section<br>
 
 Q1) What you learned across all modules
 Ans) From this course, I learnt various different concepts from machine learning, how to handle the raw with preprocess and make ready for the insightable data that is ready to use. Here are the different learnings from this course:<br>
@@ -23,7 +23,7 @@ using the svm, decision tree to start cleaning and ready the model without overf
 Q) AI Statement (Write a paragraph on how you used Generative AI for these projects)?<br>
 Ans) With the usage of AI like Gemini, Claude and chatgpt, I understood even complex topics into easy steps by following the scenario and asking the LLM to explain it in a better way by explaining what we understood from the topics and giving the prompt in simple english. With usage of AI, I learnt how exactly these concepts are used in real world tasks to make decisions, getting accurate results and improving on the business note like using on classification,support vector nachines, decision trees, nueural networls with keras, and natural language processings methods.<br>
 
-Projects completed in this course:<br>
+# Projects completed in this course:<br>
 Project 1 Chapter 1: Machine Learning Review<br>
 Project 2 Chapter 3: Classification<br>
 Project 3 Chapter 5: Support Vector Machines<br>
@@ -32,5 +32,5 @@ Project 5 Chapter 8: Dimensionality Reduction<br>
 Project 6 Chapter 10: Artificial Neural Networks<br>
 Project 7 Chapter 16: Natural Language Processing<br>
 
-Link to the Project Notebooks:<br>
+# Link to the Project Notebooks:<br>
 [https://drive.google.com/drive/folders/11sr2MBaryppxqWhLI7s6cwzSBQuyVP4u?usp=drive_link](url)
